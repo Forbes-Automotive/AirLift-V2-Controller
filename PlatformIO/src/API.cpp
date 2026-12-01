@@ -116,7 +116,7 @@ void setupWiFi() {
   ota_config_t ocfg = otaDefaultConfig();
   ocfg.fwVersion  = FW_VERSION;
   ocfg.product    = "AirLift Controller";
-  ocfg.githubRepo = "adamforbes92/AirLift-V2-Controller"; // Releases/ + releases.json for "Check for updates"
+  ocfg.githubRepo = "Forbes-Automotive/AirLift-V2-Controller"; // Releases/ + releases.json for "Check for updates"
   otaManagerInit(&ocfg);
 
   wifiManagerInit(&wcfg);
