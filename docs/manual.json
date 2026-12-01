@@ -1,0 +1,38 @@
+{
+  "product": "AirLift Controller",
+  "subtitle": "Installation & Assembly Manual",
+  "firmware": "2.13",
+  "repo": "https://github.com/Forbes-Automotive/AirLift-V2-Controller",
+  "pdf_name": "AirLift-Controller-Installation-Manual",
+  "cover_image": "Images/PCBOverview.png",
+  "vars": {
+    "mx_ways": "12",
+    "repo_name": "Forbes-Automotive/AirLift-V2-Controller",
+    "repo_url": "https://github.com/Forbes-Automotive/AirLift-V2-Controller",
+    "fuse": "a 3 A fuse",
+    "power_feed": "The AirLift Controller wants a **permanent (battery) 12 V** feed on pin 1, so it can air the car out after the ignition goes off and react to the key fob while the car is parked. It powers the AirLift handheld itself, from pin 10.",
+    "disclaimer_extra": "**Air suspension.** The AirLift Controller sends commands to your air-management manifold: presets, corner moves, automatic air-out and fob actions. Check every automatic action with the car safely supported before relying on it, and never work under a car held up only by its air suspension. The AirLift frame formats were worked out from captures of one AirLift V2 system: verify them on your own before trusting any injected command. Forbes Automotive accepts no responsibility for ride-height changes, damage to the suspension or any incident caused by an automatic or remote air action."
+  },
+  "plugs": [
+    {
+      "id": "main",
+      "type": "mx23a",
+      "pins": 12,
+      "title": "Main Plug (JAE MX23A 12-way)",
+      "subtitle": "Looking into the board's header: pin 1 top right, pin 7 bottom right",
+      "labels": {
+        "1": "+12 V permanent (fused)",
+        "2": "Ground",
+        "3": "LIN 1: to AirLift handheld",
+        "4": "LIN 2: to AirLift manifold",
+        "5": "CAN High",
+        "6": "CAN Low",
+        "7": "Ignition sense (optional)",
+        "10": "+12 V out to handheld",
+        "12": "Ground (S3 board only)"
+      },
+      "note": "Grey pins are unused. Numbering is the board header's: see the header photo for where each pin sits.",
+      "mirror": true
+    }
+  ]
+}

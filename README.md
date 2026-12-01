@@ -26,6 +26,8 @@ the ESP32 **TWAI** peripheral for CAN.
 
 ---
 
+**Installation & Assembly Manual:** [read it on GitHub](docs/INSTALLATION.md) or [download the print-ready PDF](docs/AirLift-Controller-Installation-Manual.pdf): plugs and pins, wiring, fitting and first setup, step by step.
+
 ## Features at a Glance
 
 | Feature | Detail |
